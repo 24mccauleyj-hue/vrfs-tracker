@@ -1,0 +1,7 @@
+{
+  "name": "vrfs-tracker",
+  "version": "0.1.0",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "cheerio": "^1.0.0", "express": "^4.19.2" }
+}
